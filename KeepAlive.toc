@@ -1,0 +1,38 @@
+## Interface: 16001
+## Title: KeepAlive
+## Notes: Druid party and raid healing, fight history and replayable healing trials.
+## Author: goosefraba
+## Version: 0.23.2
+## X-License: GNU General Public License version 3, see LICENSE
+## SavedVariables: KeepAliveDB
+## OptionalDeps: EllesmereUIRaidFrames
+## X-Flavor: Forever
+## IconTexture: Interface\Icons\Spell_Nature_Rejuvenation
+## AddonCompartmentFunc: KeepAlive_OnAddonCompartmentClick
+
+UI.lua
+Themes.lua
+KeepAlive.lua
+Heal.lua
+Move.lua
+Party.lua
+Bar.lua
+Raid.lua
+Tools.lua
+Priority.lua
+Review.lua
+Count.lua
+Record.lua
+ReviewPage.lua
+Fight.lua
+Fights.lua
+Dashboard.lua
+Edit.lua
+Options.lua
+Minimap.lua
+Trial.lua
+Replay.lua
+Share.lua
+TrialMenu.lua
+TrialCard.lua
+TrialWindow.lua

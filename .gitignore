@@ -1,0 +1,11 @@
+# The handoff, development helpers and offline tests stay in Git.
+.claude/work/v210/
+.claude/work/shots/
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.bak
+*.orig
+*.zip
