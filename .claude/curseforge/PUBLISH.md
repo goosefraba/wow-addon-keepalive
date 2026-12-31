@@ -82,5 +82,4 @@ If 2 or 3 do not work, take them out of the description or wait with the upload.
 
 ## 5. Later versions
 
-Raise the version in `KeepAlive.toc`, add a section to `CHANGELOG.md`, build a new zip and upload it as a new file. This can be automated
-through GitHub as with WTFAY.
+See "Releasing" in `CLAUDE.md`: one push releases a new version everywhere.

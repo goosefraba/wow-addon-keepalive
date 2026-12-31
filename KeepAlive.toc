@@ -3,6 +3,7 @@
 ## Notes: Druid party and raid healing, fight history and replayable healing trials.
 ## Author: goosefraba
 ## Version: 0.23.2
+## X-Curse-Project-ID: 1923923
 ## X-License: GNU General Public License version 3, see LICENSE
 ## SavedVariables: KeepAliveDB
 ## OptionalDeps: EllesmereUIRaidFrames

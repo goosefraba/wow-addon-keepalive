@@ -28,7 +28,7 @@ Target the WoW Forever release client only, in `_forever_\Interface\AddOns\KeepA
 
 The Lua 5.1 suite passed 151 of 151 tests, including 1280×720, 1366×768 and 1920×1080. The earlier failure used a 100×40 mock screen. The disposable mutation suite caught 30 of 30 faults. All 320 old trial cases matched 0.21.0. Both 60-seed bot runs completed. All 240 synthetic replay runs verified. The renderer produced 55 views. Healing to come was inspected for the new switch and version. The fight pages, sender list, earlier and real result cards, and raid replay were inspected. The Copy code button moved clear of the score.
 
-See CLAUDE.md for the test and install commands. Keep the local changes uncommitted pending approval.
+See CLAUDE.md for the test and install commands. Commit or push only when asked: a new version on `main` is released at once.
 
 ## Still needs WoW
 

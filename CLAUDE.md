@@ -194,6 +194,20 @@ The strict mock rejects secret value misuse and protected changes in combat. The
 
 Run `bash .claude/work/install.sh` in Git Bash on the PC to mirror the source into the Forever release client and verify the TOC files by SHA-256. Close the game or run `/reload` afterwards. Restart it if it cannot see new files. Keep SavedVariables separate.
 
+## Releasing
+
+One push releases. `.github/workflows/release.yml` checks every push (`.github/release.py` and all tests); when the version in
+the TOC is new on `main`, it tags the commit, creates the GitHub release with the zip, and the tag makes CurseForge
+package the same files (webhook, `.pkgmeta`). A failed check releases nothing: fix it and push again.
+
+1. Ask the user which version (patch, minor or major). Set it in `KeepAlive.toc`.
+2. Add `## vX.Y.Z` at the top of `CHANGELOG.md`. Its text becomes the release notes.
+3. Run `python .github/release.py check` and the tests, get the user's OK, commit as `vX.Y.Z: summary` and push `main`.
+
+This replaces the tag, zip and GitHub release steps of the `release-addon` skill: **never tag by hand here**.
+Do not change the version on `main` for anything else than a release. `release.py` is the same file in KeepAlive and
+WTFAY, keep both equal.
+
 ## Not built yet
 
 Hand-authored boss scenarios and group healing assignments remain deferred. The existing replay system can already reconstruct recorded boss fights.

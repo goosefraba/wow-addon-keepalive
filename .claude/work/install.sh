@@ -37,7 +37,7 @@ $expected = @{}
 foreach ($file in $files) {
     $expected[$file] = (Get-FileHash -LiteralPath "$src\$file" -Algorithm SHA256).Hash
 }
-robocopy.exe $src $dest /MIR /IS /IT /XD .git .claude .agents .codex /XF CLAUDE.md AGENTS.md .gitignore .gitattributes *.bak *.orig *.zip .DS_Store Thumbs.db /NFL /NDL /NJH /NJS
+robocopy.exe $src $dest /MIR /IS /IT /XD .git .github .claude .agents .codex /XF .pkgmeta README.md CLAUDE.md AGENTS.md .gitignore .gitattributes *.bak *.orig *.zip .DS_Store Thumbs.db /NFL /NDL /NJH /NJS
 $code = $LASTEXITCODE
 if ($code -ge 8) { throw "Robocopy failed with $code" }
 foreach ($file in $files) {

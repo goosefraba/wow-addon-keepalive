@@ -1,0 +1,15 @@
+package-as: KeepAlive
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - .gitignore
+  - .gitattributes
+  - .github
+  - .agents
+  - .claude
+  - .codex
+  - AGENTS.md
+  - CLAUDE.md
